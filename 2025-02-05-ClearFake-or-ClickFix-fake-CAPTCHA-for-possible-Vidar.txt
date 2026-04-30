@@ -1,0 +1,55 @@
+2025-02-05 (THURSDAY): CLEARFAKE/CLICKFIX FAKE CAPTCHA LEADS TO POSSIBLE VIDAR
+
+NOTE:
+
+- The C2 for this infection has been identified as Lumma Stealer instead of Vidar: https://threatfox.abuse.ch/ioc/1405142/
+
+REFERENCES:
+
+- https://www.linkedin.com/posts/bradley-duncan-13477868_clearfake-clickfix-vidar-activity-7293070852906958848-QKyU/
+- https://bsky.app/profile/malware-traffic-analysis.net/post/3lhhvbscqmk2l
+- https://infosec.exchange/@malware_traffic/113954217780980519
+- https://x.com/malware_traffic/status/1887305751636414713
+
+COMPROMISED WEBSITE:
+
+- www.705arcade[.]ca
+
+INDICATOR FOR FAKE CAPTCHA TRAFFIC:
+
+- data-seed-prebsc-1-s1.bnbchain[.]org:8545
+
+EXAMPLE OF COPY/PASTE COMMAND FROM FAKE CAPTCHA INSTRUCTIONS:
+
+mshta hxxps[:]//check.djtvx[.]online/gkcxv.google?u=2e631b21-27da-4534-82b2-bc424dd0abc7 # ✅ ''I am not a robot - CAPTCHA Verification ID: 7651''
+
+TRAFFIC GENERATED AFTGER RUNNING THE COPY/PASTED SCRIPT:
+
+- hxxps[:]//check.djtvx[.]online/gkcxv.google?u=2e631b21-27da-4534-82b2-bc424dd0abc7 --> 302 redirect
+- hxxps[:]//u1.galvanizegestationludicrous[.]shop/sh.mp4
+- hxxps[:]//bitlunch.smogturfprance[.]shop/e7f2-4033-awjxs.captcha
+- hxxps[:]//www.mediafire[.]com/file_premium/pzse74za05xo46l/nrjjpi.mp4/file
+
+HTTPS POST-INFECTION TRAFFIC:
+
+- [Cloudflare IP address]:443 - eteherealpath[.]top - HTTPS, TLSv1.3 traffic
+
+ASSOCIATED FILES:
+
+- SHA256 hash: 1c8860b24267cf5ed4bb21db453bc3288c4e9339eeb5d85500847fe2e4dffd73
+- File size: 1,436,680 bytes
+- File type: data
+- File location: hxxps[:]//u1.galvanizegestationludicrous[.]shop/sh.mp4
+- File description: File run by mshta.exe for this infection chain that generates PowerShell command
+
+- SHA256 hash: aeb961f463c0c6a71ca565eedd5586689bbfc4c701d51bb283b6637455df118a
+- File size: 4,268,345 bytes
+- File type: ASCII text, with very long lines, with CRLF line terminators
+- File location: hxxps[:]//bitlunch.smogturfprance[.]shop/e7f2-4033-awjxs.captcha
+- File description: File retrieved by PowerShell command 
+
+- SHA256 hash: cd002e23393562cdca1c768938a5b83a21c81759a90616821001815a55dc90c0
+- File size: 1,196,032 bytes
+- File type: data
+- File location: hxxps[:]//www.mediafire[.]com/file_premium/pzse74za05xo46l/nrjjpi.mp4/file
+- File description: Encoded/encrypted binary for final malware
